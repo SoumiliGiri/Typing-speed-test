@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Typing Speed Test</title>
+
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+     <!--Header-->
+  <div class="header"> 
+    <div class="logo">
+    <img src="./assets/images/logo-large.svg" alt="">
+  </div>
+    <div class="personalBest">
+      <img src="./assets/images/icon-personal-best.svg" alt="trophy">
+      <p>Personal Best: </p>
+    </div>
+  </div>
+  
+  <!--Main Card-->
+  <div class="mainCard">
+    <!--Start Bar-->
+    <div class="startbar">
+      <div class="startLeft">
+        <span class="WPM">WPM: <span id="WPM">0</span></span>
+        <span class="Accuracy">Accuracy: <span id="Accuracy">0%</span></span>
+        <span class="Time">Time: <span id="Time">0</span></span>
+      </div>
+
+      <div class="startRight">
+        <div class="difficulty">
+          <p>Difficulty:</p>
+          <button data-difficulty="easy">Easy</button>
+          <button data-difficulty="medium" class="active">Medium</button>
+          <button data-difficulty="hard">Hard</button>
+        </div>
+        <div class="mode">
+          <p>Mode:</p>
+          <button>Timed (60s)</button>
+          <button>Passage</button>
+        </div>
+      </div>
+    </div>
+    
+    <!--Typing Section-->
+    <div class="typingSection">
+
+      <div class="startTyping">
+        <h1>Start Typing Test <br>Or click the text and start typing</h1>
+        <p>Please wait. Loading the passage may take some time.</p>
+      </div>
+      <p class="passage"></p>
+      <!--captures keystrocks-->
+      <input type="text" class="hidden-input" autocomplete="off">
+      <!-- Test Complete Start-->
+      <div class="typingEnd">
+        <h1>Test Complete!</h1>
+        <h2>Solid run. Keep pushing to beat your high score.</h2>
+
+        <div class="result">
+          <div>WPM: <span id="resultWPM">0</span></div>
+          <div>Accuracy: <span id="resultAccuracy">0%</span></div>
+          <div>Characters: <span id="resultCharacters">0</span></div>
+        </div>
+
+      </div>
+    </div>
+    <div class="restartBox">
+      <button class="restart" id="restartBtn">Start Test</button>
+    </div>
+
+    
+  </div>
+
+  <script src="script.js"></script>
+  </div>
+ 
+</body>
+</html>
